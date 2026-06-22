@@ -7,3 +7,4 @@ prisma/dev.db
 .DS_Store
 .playwright-mcp/
 *.png
+HANDOFF.md
